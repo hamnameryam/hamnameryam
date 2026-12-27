@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hamna Maryam
 
-<!--
-**hamnameryam/hamnameryam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Engineer | Agentic AI | LLM Applications | Automation
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate passionate about building intelligent applications, AI agents, and automated systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with LLMs, designing AI-powered workflows, developing backend APIs, and integrating intelligent tools to solve real-world problems.
+
+---
+
+## Technical Skills
+
+**AI & Agentic AI**
+- LangChain | LangGraph | LLMs | RAG | AI Agents | MCP
+
+**Backend & Development**
+- Python | FastAPI | Flask | Node.js | REST APIs
+
+**Automation & Integration**
+- n8n | Workflow Automation | Webhooks | API Integration
+
+**Machine Learning**
+- Scikit-learn | NLP | Deep Learning | Transformers
+
+**Databases & Tools**
+- MongoDB | MySQL | Git | GitHub | Google Colab
+
+---
+
+## Featured Projects
+
+- **Smart Research Agent** – AI-powered research assistant.
+- **MediAssist** – AI-powered hospital and doctor appointment management assistant.
+- **DebateDesk** – Multi-agent AI debate system.
+- **Product Demand Prediction** – Machine learning-based demand prediction.
+
+---
+
+## Currently Exploring
+
+- Agentic AI & Multi-Agent Systems
+- LangGraph & Advanced AI Workflows
+- Retrieval-Augmented Generation (RAG)
+- FastAPI & AI Backend Development
+- MCP & AI Tool Integration
+
+---
+
+## Connect With Me
+
+[LinkedIn](YOUR_LINKEDIN_URL) | [GitHub](https://github.com/hamnameryam)
