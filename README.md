@@ -48,4 +48,4 @@ I enjoy working with LLMs, designing AI-powered workflows, developing backend AP
 
 ## Connect With Me
 
-[LinkedIn](YOUR_LINKEDIN_URL) | [GitHub](https://github.com/hamnameryam)
+[LinkedIn](www.linkedin.com/in/hamna-maryam-635aaa376) | [GitHub](https://github.com/hamnameryam)
